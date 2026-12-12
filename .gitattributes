@@ -1,0 +1,7 @@
+# Language stats: the collected static files are the Unify theme, Django
+# admin, CKEditor and the other apps' assets, not code of this project;
+# media is uploads and the backups are database dumps.
+static/** linguist-vendored
+project/static/** linguist-vendored
+media/** linguist-vendored
+backup*.json linguist-generated
